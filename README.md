@@ -2,7 +2,15 @@
 
 *Un laboratoire d'expérimentation 100 % local, hors-ligne et ultra-rapide pour exécuter et hacker des modèles d'IA directement dans le navigateur via WebGPU.*
 
-Créé par **@thestrangemonster** & **Antigravity**.
+Créé par **@thestrangemonster** & **Antigravity**, construit sur les fondations exceptionnelles de l'écosystème Hugging Face & Google.
+
+---
+
+## 🙏 Remerciements & Crédits d'origine
+Ce projet est une évolution locale et autonome qui s'appuie sur le travail monumental et pionnier des équipes et créateurs suivants :
+- **Joshua Lochner (@Xenova)** & l'équipe **Hugging Face / Transformers.js** pour l'implémentation de référence WebGPU dans le navigateur, les shaders mathématiques et l'architecture Fable.
+- **L'équipe Google DeepMind & Gemma** pour l'entraînement et la mise à disposition libre du modèle **Gemma-4 E2B QAT Mobile**, taillé sur mesure pour l'inférence sur appareil (*on-device*).
+- **La communauté open-source Hugging Face** pour l'inspiration et l'accessibilité des technologies WebGPU.
 
 ---
 
