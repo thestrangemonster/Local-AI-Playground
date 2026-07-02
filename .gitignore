@@ -1,0 +1,23 @@
+# ==========================================
+# Protection contre les gros fichiers (Models)
+# ==========================================
+models/
+*.safetensors
+*.bin
+*.onnx
+*.gguf
+*.pt
+*.pth
+
+# ==========================================
+# Fichiers système & IDE
+# ==========================================
+.DS_Store
+.apple/
+.vscode/
+.idea/
+*.log
+__pycache__/
+*.pyc
+.env
+.env.local
